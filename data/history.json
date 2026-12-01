@@ -1328,9 +1328,9 @@
       "tags": {
         "purchaseData (estructura completa)": "N/V",
         "window.cnstrc.userId": "MISSING",
-        "data-cnstrc-search-form": "OK",
-        "data-cnstrc-search-input": "OK",
-        "data-cnstrc-search-submit-btn": "OK",
+        "data-cnstrc-search-form": "MISSING",
+        "data-cnstrc-search-input": "MISSING",
+        "data-cnstrc-search-submit-btn": "MISSING",
         "data-cnstrc-item-id (carrusel)": "N/A",
         "data-cnstrc-item-variation-id (carrusel)": "N/A",
         "data-cnstrc-item-price (carrusel)": "N/A",
@@ -1338,59 +1338,34 @@
         "data-cnstrc-autosuggest": "N/V",
         "data-cnstrc-item-section": "N/V",
         "data-cnstrc-item-id (autocomplete)": "N/V",
-        "data-cnstrc-search": "OK",
-        "data-cnstrc-num-results": "OK",
-        "data-cnstrc-item-id (PLP)": "OK",
-        "data-cnstrc-item-variation-id (PLP)": "OK",
-        "data-cnstrc-item-price (PLP)": "OK",
-        "data-cnstrc-btn (PLP)": "OK",
-        "data-cnstrc-browse": "OK",
-        "data-cnstrc-filter-name": "OK",
-        "data-cnstrc-filter-value": "OK",
-        "data-cnstrc-num-results (Browse)": "OK",
-        "data-cnstrc-item-id (Browse)": "OK",
-        "data-cnstrc-item-variation-id (Browse)": "OK",
-        "data-cnstrc-product-detail": "OK",
-        "data-cnstrc-item-id (PDP)": "OK",
-        "data-cnstrc-item-variation-id (PDP)": "OK",
-        "data-cnstrc-item-price (PDP)": "OK",
-        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "OK",
-        "data-cnstrc-recommendations": "OK",
-        "data-cnstrc-recommendations-pod-id": "OK",
-        "data-cnstrc-result-id": "OK",
-        "data-cnstrc-num-results (recs)": "OK",
-        "data-cnstrc-item-id (recs)": "OK",
-        "data-cnstrc-item-variation-id (recs)": "OK"
+        "data-cnstrc-search": "MISSING",
+        "data-cnstrc-num-results": "MISSING",
+        "data-cnstrc-item-id (PLP)": "MISSING",
+        "data-cnstrc-item-variation-id (PLP)": "MISSING",
+        "data-cnstrc-item-price (PLP)": "N/A",
+        "data-cnstrc-btn (PLP)": "N/A",
+        "data-cnstrc-browse": "MISSING",
+        "data-cnstrc-filter-name": "MISSING",
+        "data-cnstrc-filter-value": "MISSING",
+        "data-cnstrc-num-results (Browse)": "MISSING",
+        "data-cnstrc-item-id (Browse)": "MISSING",
+        "data-cnstrc-item-variation-id (Browse)": "MISSING",
+        "data-cnstrc-product-detail": "MISSING",
+        "data-cnstrc-item-id (PDP)": "MISSING",
+        "data-cnstrc-item-variation-id (PDP)": "MISSING",
+        "data-cnstrc-item-price (PDP)": "MISSING",
+        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "MISSING",
+        "data-cnstrc-recommendations": "MISSING",
+        "data-cnstrc-recommendations-pod-id": "MISSING",
+        "data-cnstrc-result-id": "MISSING",
+        "data-cnstrc-num-results (recs)": "MISSING",
+        "data-cnstrc-item-id (recs)": "MISSING",
+        "data-cnstrc-item-variation-id (recs)": "MISSING"
       },
       "collections": {
-        "measured": [
-          {
-            "url": "https://www.paris.cl/search?pmid=evento-marketplace-equipamiento-fitness",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK",
-              "data-cnstrc-item-variation-id": "OK"
-            },
-            "pct": 100
-          },
-          {
-            "url": "https://www.paris.cl/search?cgid=dprSupDep",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK",
-              "data-cnstrc-item-variation-id": "OK"
-            },
-            "pct": 100
-          }
-        ],
-        "summaryPct": 100,
-        "discovered": 2
+        "measured": [],
+        "summaryPct": null,
+        "discovered": 0
       }
     }
   ],
@@ -2658,25 +2633,25 @@
         "data-cnstrc-item-id (recs)": "N/A",
         "data-cnstrc-item-variation-id (recs)": "N/A",
         "window.cnstrc.userId": "MISSING",
-        "data-cnstrc-search-form": "OK",
-        "data-cnstrc-search-input": "OK",
-        "data-cnstrc-search-submit-btn": "OK",
-        "data-cnstrc-item-id (carrusel)": "OK",
-        "data-cnstrc-item-price (carrusel)": "OK",
-        "data-cnstrc-btn (carrusel)": "OK",
+        "data-cnstrc-search-form": "MISSING",
+        "data-cnstrc-search-input": "MISSING",
+        "data-cnstrc-search-submit-btn": "MISSING",
+        "data-cnstrc-item-id (carrusel)": "N/A",
+        "data-cnstrc-item-price (carrusel)": "N/A",
+        "data-cnstrc-btn (carrusel)": "N/A",
         "data-cnstrc-autosuggest": "N/V",
         "data-cnstrc-item-section": "N/V",
         "data-cnstrc-item-id (autocomplete)": "N/V",
-        "data-cnstrc-search": "OK",
-        "data-cnstrc-num-results": "OK",
+        "data-cnstrc-search": "MISSING",
+        "data-cnstrc-num-results": "MISSING",
         "data-cnstrc-item-id (PLP)": "MISSING",
         "data-cnstrc-item-price (PLP)": "N/A",
         "data-cnstrc-btn (PLP)": "N/A",
-        "data-cnstrc-browse": "OK",
-        "data-cnstrc-filter-name": "OK",
-        "data-cnstrc-filter-value": "OK",
-        "data-cnstrc-num-results (Browse)": "OK",
-        "data-cnstrc-item-id (Browse)": "OK",
+        "data-cnstrc-browse": "MISSING",
+        "data-cnstrc-filter-name": "MISSING",
+        "data-cnstrc-filter-value": "MISSING",
+        "data-cnstrc-num-results (Browse)": "MISSING",
+        "data-cnstrc-item-id (Browse)": "MISSING",
         "data-cnstrc-product-detail": "MISSING",
         "data-cnstrc-item-id (PDP)": "MISSING",
         "data-cnstrc-item-price (PDP)": "MISSING",
@@ -6015,28 +5990,27 @@
             "home": {
               "url": "https://www.jumbo.cl/",
               "loaded": true,
-              "hits": 49,
+              "hits": 45,
               "events": {
                 "page_view": 3,
                 "view_promotion": 24,
-                "view_item_list": 20,
+                "view_item_list": 16,
                 "user_engagement": 2
               },
               "consent": "otorgado",
               "dataLayer": {
                 "gtm.js": 1,
+                "PageviewVirtual": 1,
+                "gtm.dom": 1,
+                "promotionsView": 12,
                 "OneTrustLoaded": 2,
                 "OptanonLoaded": 2,
                 "OneTrustGroupsUpdated": 2,
-                "PageviewVirtual": 1,
-                "promotionsView": 12,
-                "impressions": 10,
-                "gtm.dom": 1,
+                "impressions": 8,
                 "gtm.load": 1,
-                "gtm.click": 1,
+                "gtm.click": 2,
                 "seg_sid_rotated": 1,
-                "gtm.timer": 2,
-                "gtm.scrollDepth": 1
+                "gtm.timer": 1
               }
             },
             "search": {
@@ -6055,36 +6029,33 @@
                 "OneTrustLoaded": 1,
                 "OptanonLoaded": 1,
                 "OneTrustGroupsUpdated": 1,
-                "gtm.load": 1,
                 "PageviewVirtual": 1,
                 "impressions": 6,
-                "gtm.timer": 2,
-                "gtm.scrollDepth": 2
+                "gtm.load": 1,
+                "gtm.timer": 1,
+                "gtm.scrollDepth": 1
               }
             },
             "plp": {
               "url": "https://www.jumbo.cl/lacteos-huevos-y-congelados/leches/leche-liquida",
               "loaded": true,
-              "hits": 27,
+              "hits": 19,
               "events": {
                 "page_view": 4,
-                "ad_impression": 2,
-                "view_item_list": 16,
-                "view_promotion": 4,
+                "view_item_list": 14,
                 "scroll": 1
               },
               "consent": "otorgado",
               "dataLayer": {
                 "gtm.js": 1,
-                "PageviewVirtual": 1,
                 "OneTrustLoaded": 1,
                 "OptanonLoaded": 1,
                 "OneTrustGroupsUpdated": 1,
-                "impressions": 7,
-                "promotionsView": 1,
                 "gtm.dom": 1,
                 "gtm.load": 1,
-                "gtm.scrollDepth": 2
+                "PageviewVirtual": 1,
+                "impressions": 6,
+                "gtm.scrollDepth": 1
               }
             },
             "pdp": {
@@ -6110,7 +6081,7 @@
                 "impressions": 2,
                 "gtm.load": 1,
                 "Interaction": 1,
-                "gtm.scrollDepth": 2
+                "gtm.scrollDepth": 1
               }
             }
           },
@@ -6125,7 +6096,7 @@
           ],
           "unexpectedIds": [],
           "consentAction": "selector #onetrust-accept-btn-handler",
-          "blocked": 187
+          "blocked": 176
         }
       }
     }
