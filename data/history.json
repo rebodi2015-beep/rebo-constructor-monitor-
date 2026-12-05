@@ -1,49 +1,6 @@
 {
   "paris": [
     {
-      "date": "2026-11-03",
-      "source": "automated",
-      "tags": {
-        "window.cnstrc.userId": "MISSING",
-        "purchaseData (estructura completa)": "N/V",
-        "data-cnstrc-search-form": "MISSING",
-        "data-cnstrc-search-input": "MISSING",
-        "data-cnstrc-search-submit-btn": "MISSING",
-        "data-cnstrc-autosuggest": "N/V",
-        "data-cnstrc-item-section": "N/V",
-        "data-cnstrc-item-id (autocomplete)": "N/V",
-        "data-cnstrc-search": "MISSING",
-        "data-cnstrc-num-results": "MISSING",
-        "data-cnstrc-item-id (PLP)": "MISSING",
-        "data-cnstrc-item-variation-id (PLP)": "MISSING",
-        "data-cnstrc-item-price (PLP)": "N/A",
-        "data-cnstrc-btn (PLP)": "N/A",
-        "data-cnstrc-browse": "MISSING",
-        "data-cnstrc-filter-name": "MISSING",
-        "data-cnstrc-filter-value": "MISSING",
-        "data-cnstrc-product-detail": "MISSING",
-        "data-cnstrc-item-id (PDP)": "MISSING",
-        "data-cnstrc-item-variation-id (PDP)": "MISSING",
-        "data-cnstrc-item-price (PDP)": "MISSING",
-        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "MISSING",
-        "data-cnstrc-item-id (carrusel)": "N/A",
-        "data-cnstrc-item-variation-id (carrusel)": "N/A",
-        "data-cnstrc-item-price (carrusel)": "N/A",
-        "data-cnstrc-btn (carrusel)": "N/A",
-        "data-cnstrc-recommendations": "MISSING",
-        "data-cnstrc-recommendations-pod-id": "MISSING",
-        "data-cnstrc-result-id": "MISSING",
-        "data-cnstrc-num-results (recs)": "MISSING",
-        "data-cnstrc-item-id (recs)": "MISSING",
-        "data-cnstrc-item-variation-id (recs)": "MISSING"
-      },
-      "collections": {
-        "measured": [],
-        "summaryPct": null,
-        "discovered": 0
-      }
-    },
-    {
       "date": "2026-11-04",
       "source": "automated",
       "tags": {
@@ -1333,6 +1290,52 @@
     },
     {
       "date": "2026-12-04",
+      "source": "automated",
+      "tags": {
+        "purchaseData (estructura completa)": "N/V",
+        "window.cnstrc.userId": "MISSING",
+        "data-cnstrc-search-form": "MISSING",
+        "data-cnstrc-search-input": "MISSING",
+        "data-cnstrc-search-submit-btn": "MISSING",
+        "data-cnstrc-item-id (carrusel)": "N/A",
+        "data-cnstrc-item-variation-id (carrusel)": "N/A",
+        "data-cnstrc-item-price (carrusel)": "N/A",
+        "data-cnstrc-btn (carrusel)": "N/A",
+        "data-cnstrc-autosuggest": "N/V",
+        "data-cnstrc-item-section": "N/V",
+        "data-cnstrc-item-id (autocomplete)": "N/V",
+        "data-cnstrc-search": "MISSING",
+        "data-cnstrc-num-results": "MISSING",
+        "data-cnstrc-item-id (PLP)": "MISSING",
+        "data-cnstrc-item-variation-id (PLP)": "MISSING",
+        "data-cnstrc-item-price (PLP)": "N/A",
+        "data-cnstrc-btn (PLP)": "N/A",
+        "data-cnstrc-browse": "MISSING",
+        "data-cnstrc-filter-name": "MISSING",
+        "data-cnstrc-filter-value": "MISSING",
+        "data-cnstrc-num-results (Browse)": "MISSING",
+        "data-cnstrc-item-id (Browse)": "MISSING",
+        "data-cnstrc-item-variation-id (Browse)": "MISSING",
+        "data-cnstrc-product-detail": "MISSING",
+        "data-cnstrc-item-id (PDP)": "MISSING",
+        "data-cnstrc-item-variation-id (PDP)": "MISSING",
+        "data-cnstrc-item-price (PDP)": "MISSING",
+        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "MISSING",
+        "data-cnstrc-recommendations": "MISSING",
+        "data-cnstrc-recommendations-pod-id": "MISSING",
+        "data-cnstrc-result-id": "MISSING",
+        "data-cnstrc-num-results (recs)": "MISSING",
+        "data-cnstrc-item-id (recs)": "MISSING",
+        "data-cnstrc-item-variation-id (recs)": "MISSING"
+      },
+      "collections": {
+        "measured": [],
+        "summaryPct": null,
+        "discovered": 0
+      }
+    },
+    {
+      "date": "2026-12-05",
       "source": "automated",
       "tags": {
         "purchaseData (estructura completa)": "N/V",
@@ -1380,49 +1383,6 @@
   ],
   "easy": [
     {
-      "date": "2026-11-03",
-      "source": "automated",
-      "tags": {
-        "window.cnstrc.userId": "MISSING",
-        "purchaseData (estructura completa)": "N/V",
-        "data-cnstrc-search-form": "MISSING",
-        "data-cnstrc-search-input": "MISSING",
-        "data-cnstrc-search-submit-btn": "MISSING",
-        "data-cnstrc-autosuggest": "N/V",
-        "data-cnstrc-item-section": "N/V",
-        "data-cnstrc-item-id (autocomplete)": "N/V",
-        "data-cnstrc-search": "MISSING",
-        "data-cnstrc-num-results": "MISSING",
-        "data-cnstrc-item-id (PLP)": "MISSING",
-        "data-cnstrc-item-variation-id (PLP)": "N/A",
-        "data-cnstrc-item-price (PLP)": "N/A",
-        "data-cnstrc-btn (PLP)": "N/A",
-        "data-cnstrc-browse": "MISSING",
-        "data-cnstrc-filter-name": "MISSING",
-        "data-cnstrc-filter-value": "MISSING",
-        "data-cnstrc-product-detail": "MISSING",
-        "data-cnstrc-item-id (PDP)": "MISSING",
-        "data-cnstrc-item-variation-id (PDP)": "N/A",
-        "data-cnstrc-item-price (PDP)": "MISSING",
-        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "MISSING",
-        "data-cnstrc-item-id (carrusel)": "N/A",
-        "data-cnstrc-item-variation-id (carrusel)": "N/A",
-        "data-cnstrc-item-price (carrusel)": "N/A",
-        "data-cnstrc-btn (carrusel)": "N/A",
-        "data-cnstrc-recommendations": "N/A",
-        "data-cnstrc-recommendations-pod-id": "N/A",
-        "data-cnstrc-result-id": "N/A",
-        "data-cnstrc-num-results (recs)": "N/A",
-        "data-cnstrc-item-id (recs)": "N/A",
-        "data-cnstrc-item-variation-id (recs)": "N/A"
-      },
-      "collections": {
-        "measured": [],
-        "summaryPct": null,
-        "discovered": 0
-      }
-    },
-    {
       "date": "2026-11-04",
       "source": "automated",
       "tags": {
@@ -2680,119 +2640,55 @@
         "summaryPct": null,
         "discovered": 0
       }
-    }
-  ],
-  "jumbo": [
+    },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-05",
       "source": "automated",
       "tags": {
-        "window.cnstrc.userId": "MISSING",
         "purchaseData (estructura completa)": "N/V",
-        "data-cnstrc-search-form": "OK",
-        "data-cnstrc-search-input": "OK",
-        "data-cnstrc-search-submit-btn": "OK",
-        "data-cnstrc-autosuggest": "N/V",
-        "data-cnstrc-item-section": "N/V",
-        "data-cnstrc-item-id (autocomplete)": "OK",
-        "data-cnstrc-search": "MISSING",
-        "data-cnstrc-num-results": "OK",
-        "data-cnstrc-item-id (PLP)": "OK",
         "data-cnstrc-item-variation-id (PLP)": "N/A",
-        "data-cnstrc-item-price (PLP)": "OK",
-        "data-cnstrc-btn (PLP)": "OK",
-        "data-cnstrc-browse": "OK",
-        "data-cnstrc-filter-name": "OK",
-        "data-cnstrc-filter-value": "OK",
-        "data-cnstrc-product-detail": "OK",
-        "data-cnstrc-item-id (PDP)": "OK",
+        "data-cnstrc-item-variation-id (Browse)": "N/A",
         "data-cnstrc-item-variation-id (PDP)": "N/A",
-        "data-cnstrc-item-price (PDP)": "OK",
-        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "OK",
-        "data-cnstrc-item-id (carrusel)": "OK",
         "data-cnstrc-item-variation-id (carrusel)": "N/A",
-        "data-cnstrc-item-price (carrusel)": "OK",
-        "data-cnstrc-btn (carrusel)": "OK",
         "data-cnstrc-recommendations": "N/A",
         "data-cnstrc-recommendations-pod-id": "N/A",
         "data-cnstrc-result-id": "N/A",
         "data-cnstrc-num-results (recs)": "N/A",
         "data-cnstrc-item-id (recs)": "N/A",
-        "data-cnstrc-item-variation-id (recs)": "N/A"
+        "data-cnstrc-item-variation-id (recs)": "N/A",
+        "window.cnstrc.userId": "MISSING",
+        "data-cnstrc-search-form": "MISSING",
+        "data-cnstrc-search-input": "MISSING",
+        "data-cnstrc-search-submit-btn": "MISSING",
+        "data-cnstrc-item-id (carrusel)": "N/A",
+        "data-cnstrc-item-price (carrusel)": "N/A",
+        "data-cnstrc-btn (carrusel)": "N/A",
+        "data-cnstrc-autosuggest": "N/V",
+        "data-cnstrc-item-section": "N/V",
+        "data-cnstrc-item-id (autocomplete)": "N/V",
+        "data-cnstrc-search": "MISSING",
+        "data-cnstrc-num-results": "MISSING",
+        "data-cnstrc-item-id (PLP)": "MISSING",
+        "data-cnstrc-item-price (PLP)": "N/A",
+        "data-cnstrc-btn (PLP)": "N/A",
+        "data-cnstrc-browse": "MISSING",
+        "data-cnstrc-filter-name": "MISSING",
+        "data-cnstrc-filter-value": "MISSING",
+        "data-cnstrc-num-results (Browse)": "MISSING",
+        "data-cnstrc-item-id (Browse)": "MISSING",
+        "data-cnstrc-product-detail": "MISSING",
+        "data-cnstrc-item-id (PDP)": "MISSING",
+        "data-cnstrc-item-price (PDP)": "MISSING",
+        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "MISSING"
       },
       "collections": {
-        "measured": [
-          {
-            "url": "https://www.jumbo.cl/busca?fq=H%3A30883",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK"
-            },
-            "pct": 100
-          },
-          {
-            "url": "https://www.jumbo.cl/busca?fq=H%3A32828&nombre_promo=home-huincha-despacho-dsp-gratis-master-dog-y-cat-s44-02112026",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK"
-            },
-            "pct": 100
-          },
-          {
-            "url": "https://www.jumbo.cl/busca?fq=H%3A32728&nombre_promo=home-banner-proveedor-banner-ppal-proveedor-unilever-pack-omo-s44-27102026",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK"
-            },
-            "pct": 100
-          },
-          {
-            "url": "https://www.jumbo.cl/busca?fq=H%3A32727&nombre_promo=home-grilla-especial-llego-temporada-esparragos-nacionales-s45-03112026",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK"
-            },
-            "pct": 100
-          },
-          {
-            "url": "https://www.jumbo.cl/busca?fq=H%3A32820&nombre_promo=home-grilla-especial-mmpp-lanzamiento-nuevos-aceite-salsa-soya-s45-03112026",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK"
-            },
-            "pct": 100
-          },
-          {
-            "url": "https://www.jumbo.cl/busca?fq=H%3A32776&nombre_promo=home-vitrina-ofertas-exclusivas-online-todas-las-ofertas-27102026",
-            "tags": {
-              "data-cnstrc-browse": "OK",
-              "data-cnstrc-filter-name": "OK",
-              "data-cnstrc-filter-value": "OK",
-              "data-cnstrc-num-results": "OK",
-              "data-cnstrc-item-id": "OK"
-            },
-            "pct": 100
-          }
-        ],
-        "summaryPct": 100,
-        "discovered": 6
+        "measured": [],
+        "summaryPct": null,
+        "discovered": 0
       }
-    },
+    }
+  ],
+  "jumbo": [
     {
       "date": "2026-11-04",
       "source": "automated",
@@ -6536,50 +6432,51 @@
           "blocked": 175
         }
       }
-    }
-  ],
-  "santaisabel": [
+    },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-05",
       "source": "automated",
       "tags": {
-        "window.cnstrc.userId": "MISSING",
         "purchaseData (estructura completa)": "N/V",
-        "data-cnstrc-search-form": "OK",
-        "data-cnstrc-search-input": "OK",
-        "data-cnstrc-search-submit-btn": "OK",
-        "data-cnstrc-autosuggest": "N/V",
-        "data-cnstrc-item-section": "N/V",
-        "data-cnstrc-item-id (autocomplete)": "OK",
-        "data-cnstrc-search": "MISSING",
-        "data-cnstrc-num-results": "OK",
-        "data-cnstrc-item-id (PLP)": "OK",
         "data-cnstrc-item-variation-id (PLP)": "N/A",
-        "data-cnstrc-item-price (PLP)": "OK",
-        "data-cnstrc-btn (PLP)": "OK",
-        "data-cnstrc-browse": "OK",
-        "data-cnstrc-filter-name": "OK",
-        "data-cnstrc-filter-value": "OK",
-        "data-cnstrc-product-detail": "OK",
-        "data-cnstrc-item-id (PDP)": "OK",
+        "data-cnstrc-item-variation-id (Browse)": "N/A",
         "data-cnstrc-item-variation-id (PDP)": "N/A",
-        "data-cnstrc-item-price (PDP)": "OK",
-        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "OK",
-        "data-cnstrc-item-id (carrusel)": "OK",
         "data-cnstrc-item-variation-id (carrusel)": "N/A",
-        "data-cnstrc-item-price (carrusel)": "OK",
-        "data-cnstrc-btn (carrusel)": "OK",
         "data-cnstrc-recommendations": "N/A",
         "data-cnstrc-recommendations-pod-id": "N/A",
         "data-cnstrc-result-id": "N/A",
         "data-cnstrc-num-results (recs)": "N/A",
         "data-cnstrc-item-id (recs)": "N/A",
-        "data-cnstrc-item-variation-id (recs)": "N/A"
+        "data-cnstrc-item-variation-id (recs)": "N/A",
+        "window.cnstrc.userId": "MISSING",
+        "data-cnstrc-search-form": "OK",
+        "data-cnstrc-search-input": "OK",
+        "data-cnstrc-search-submit-btn": "OK",
+        "data-cnstrc-item-id (carrusel)": "OK",
+        "data-cnstrc-item-price (carrusel)": "OK",
+        "data-cnstrc-btn (carrusel)": "OK",
+        "data-cnstrc-autosuggest": "N/V",
+        "data-cnstrc-item-section": "N/V",
+        "data-cnstrc-item-id (autocomplete)": "N/V",
+        "data-cnstrc-search": "OK",
+        "data-cnstrc-num-results": "OK",
+        "data-cnstrc-item-id (PLP)": "OK",
+        "data-cnstrc-item-price (PLP)": "OK",
+        "data-cnstrc-btn (PLP)": "OK",
+        "data-cnstrc-browse": "OK",
+        "data-cnstrc-filter-name": "OK",
+        "data-cnstrc-filter-value": "OK",
+        "data-cnstrc-num-results (Browse)": "OK",
+        "data-cnstrc-item-id (Browse)": "OK",
+        "data-cnstrc-product-detail": "OK",
+        "data-cnstrc-item-id (PDP)": "OK",
+        "data-cnstrc-item-price (PDP)": "OK",
+        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "OK"
       },
       "collections": {
         "measured": [
           {
-            "url": "https://www.santaisabel.cl/busca?fq=H%3A11554",
+            "url": "https://www.jumbo.cl/busca?fq=H%3A30883",
             "tags": {
               "data-cnstrc-browse": "OK",
               "data-cnstrc-filter-name": "OK",
@@ -6590,7 +6487,7 @@
             "pct": 100
           },
           {
-            "url": "https://www.santaisabel.cl/busca?fq=H%3A11787&nombre_promo=home-banner-carne-molida-s45-03112026",
+            "url": "https://www.jumbo.cl/busca?fq=H%3A33414&nombre_promo=home-banner-todas-las-ofertas-vinos-24112026",
             "tags": {
               "data-cnstrc-browse": "OK",
               "data-cnstrc-filter-name": "OK",
@@ -6601,7 +6498,7 @@
             "pct": 100
           },
           {
-            "url": "https://www.santaisabel.cl/busca?fq=H%3A11806&nombre_promo=home-banner-MMPP-legumbres-s45-03112026",
+            "url": "https://www.jumbo.cl/busca?fq=H%3A33457&nombre_promo=home-banner-proveedor-nestle-011202026",
             "tags": {
               "data-cnstrc-browse": "OK",
               "data-cnstrc-filter-name": "OK",
@@ -6612,7 +6509,7 @@
             "pct": 100
           },
           {
-            "url": "https://www.santaisabel.cl/busca?fq=H%3A12171&nombre_promo=home-banner-andina-bebidas-s45-03112026",
+            "url": "https://www.jumbo.cl/busca?fq=H%3A33396&nombre_promo=home-huincha-bombaz-todo-huggies-03122026",
             "tags": {
               "data-cnstrc-browse": "OK",
               "data-cnstrc-filter-name": "OK",
@@ -6623,7 +6520,7 @@
             "pct": 100
           },
           {
-            "url": "https://www.santaisabel.cl/busca?fq=H%3A12111&nombre_promo=home-banner-Adornos-de-navidad-s44-27102026",
+            "url": "https://www.jumbo.cl/busca?fq=H%3A33493&nombre_promo=home-huincha-bombazo-not-milk-03122026",
             "tags": {
               "data-cnstrc-browse": "OK",
               "data-cnstrc-filter-name": "OK",
@@ -6634,7 +6531,7 @@
             "pct": 100
           },
           {
-            "url": "https://www.santaisabel.cl/busca?fq=H%3A9473&nombre_promo=home-huincha-especial-torta-mes-noviembre-10990-torta-crema-pina-s45-01012026",
+            "url": "https://www.jumbo.cl/busca?fq=H%3A33188&nombre_promo=home-huincha-especial-tu-caja-navidena-s49-01122026",
             "tags": {
               "data-cnstrc-browse": "OK",
               "data-cnstrc-filter-name": "OK",
@@ -6647,8 +6544,149 @@
         ],
         "summaryPct": 100,
         "discovered": 6
+      },
+      "ga4": {
+        "tags": {
+          "GA4 activo (home)": "OK",
+          "page_view (home)": "OK",
+          "view_item_list (home)": "OK",
+          "view_promotion (home)": "OK",
+          "GA4 activo (búsqueda)": "OK",
+          "page_view (búsqueda)": "OK",
+          "search / view_search_results": "NO VISTO",
+          "view_item_list (búsqueda)": "OK",
+          "GA4 activo (categoría)": "OK",
+          "page_view (categoría)": "OK",
+          "view_item_list (categoría)": "OK",
+          "GA4 activo (PDP)": "OK",
+          "page_view (PDP)": "OK",
+          "view_item (PDP)": "OK"
+        },
+        "reasons": {},
+        "meta": {
+          "pages": {
+            "home": {
+              "url": "https://www.jumbo.cl/",
+              "loaded": true,
+              "hits": 49,
+              "events": {
+                "page_view": 3,
+                "view_promotion": 30,
+                "view_item_list": 13,
+                "user_engagement": 2,
+                "scroll": 1
+              },
+              "consent": "otorgado",
+              "dataLayer": {
+                "gtm.js": 1,
+                "PageviewVirtual": 1,
+                "gtm.dom": 1,
+                "promotionsView": 17,
+                "OneTrustLoaded": 2,
+                "OptanonLoaded": 2,
+                "OneTrustGroupsUpdated": 2,
+                "impressions": 10,
+                "gtm.load": 1,
+                "gtm.click": 1,
+                "gtm.click-v2": 1,
+                "seg_sid_rotated": 1,
+                "gtm.timer": 1,
+                "gtm.scrollDepth": 1
+              }
+            },
+            "search": {
+              "url": "https://www.jumbo.cl/busqueda?ft=leche",
+              "loaded": true,
+              "hits": 22,
+              "events": {
+                "page_view": 4,
+                "view_item_list": 14,
+                "view_promotion": 2,
+                "scroll": 2
+              },
+              "consent": "otorgado",
+              "dataLayer": {
+                "gtm.js": 1,
+                "gtm.dom": 1,
+                "OneTrustLoaded": 1,
+                "OptanonLoaded": 1,
+                "OneTrustGroupsUpdated": 1,
+                "PageviewVirtual": 1,
+                "impressions": 6,
+                "gtm.load": 1,
+                "gtm.timer": 1,
+                "promotionsView": 1,
+                "gtm.scrollDepth": 1
+              }
+            },
+            "plp": {
+              "url": "https://www.jumbo.cl/lacteos-huevos-y-congelados/leches/leche-liquida",
+              "loaded": true,
+              "hits": 22,
+              "events": {
+                "ad_impression": 1,
+                "page_view": 4,
+                "view_item_list": 14,
+                "view_promotion": 2,
+                "scroll": 1
+              },
+              "consent": "otorgado",
+              "dataLayer": {
+                "gtm.js": 1,
+                "gtm.dom": 1,
+                "gtm.load": 1,
+                "OneTrustLoaded": 1,
+                "OptanonLoaded": 1,
+                "OneTrustGroupsUpdated": 1,
+                "PageviewVirtual": 1,
+                "impressions": 6,
+                "gtm.scrollDepth": 1
+              }
+            },
+            "pdp": {
+              "url": "https://www.jumbo.cl/leche-soprole-natural-1-litro/p",
+              "loaded": true,
+              "hits": 17,
+              "events": {
+                "page_view": 4,
+                "view_item": 4,
+                "view_item_list": 6,
+                "event_interactive": 2,
+                "scroll": 1
+              },
+              "consent": "otorgado",
+              "dataLayer": {
+                "gtm.js": 1,
+                "OneTrustLoaded": 1,
+                "OptanonLoaded": 1,
+                "OneTrustGroupsUpdated": 1,
+                "gtm.dom": 1,
+                "gtm.load": 1,
+                "PageviewVirtual": 1,
+                "productDetail": 1,
+                "impressions": 2,
+                "Interaction": 1,
+                "gtm.scrollDepth": 1
+              }
+            }
+          },
+          "ids": [
+            "G-263BD8JJ77",
+            "G-XLPL1HXJ24"
+          ],
+          "hosts": [
+            "server-side-tagging-lxwfwdlp7q-ue.a.run.app",
+            "www.google-analytics.com",
+            "analytics.google.com"
+          ],
+          "unexpectedIds": [],
+          "consentAction": "selector #onetrust-accept-btn-handler",
+          "blocked": 179
+        }
       }
-    },
+    }
+  ],
+  "santaisabel": [
     {
       "date": "2026-11-04",
       "source": "automated",
@@ -9804,6 +9842,119 @@
           },
           {
             "url": "https://www.santaisabel.cl/busca?fq=H%3A11725&nombre_promo=home-huincha-pollo-asado-deli-s49-04122026",
+            "tags": {
+              "data-cnstrc-browse": "OK",
+              "data-cnstrc-filter-name": "OK",
+              "data-cnstrc-filter-value": "OK",
+              "data-cnstrc-num-results": "OK",
+              "data-cnstrc-item-id": "OK"
+            },
+            "pct": 100
+          },
+          {
+            "url": "https://www.santaisabel.cl/busca?fq=H%3A12197&nombre_promo=home-huincha-black-friday-caja-navidena-s49-01122026",
+            "tags": {
+              "data-cnstrc-browse": "OK",
+              "data-cnstrc-filter-name": "OK",
+              "data-cnstrc-filter-value": "OK",
+              "data-cnstrc-num-results": "OK",
+              "data-cnstrc-item-id": "OK"
+            },
+            "pct": 100
+          }
+        ],
+        "summaryPct": 100,
+        "discovered": 6
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "source": "automated",
+      "tags": {
+        "purchaseData (estructura completa)": "N/V",
+        "data-cnstrc-item-variation-id (PLP)": "N/A",
+        "data-cnstrc-item-variation-id (Browse)": "N/A",
+        "data-cnstrc-item-variation-id (PDP)": "N/A",
+        "data-cnstrc-item-variation-id (carrusel)": "N/A",
+        "data-cnstrc-recommendations": "N/A",
+        "data-cnstrc-recommendations-pod-id": "N/A",
+        "data-cnstrc-result-id": "N/A",
+        "data-cnstrc-num-results (recs)": "N/A",
+        "data-cnstrc-item-id (recs)": "N/A",
+        "data-cnstrc-item-variation-id (recs)": "N/A",
+        "window.cnstrc.userId": "MISSING",
+        "data-cnstrc-search-form": "OK",
+        "data-cnstrc-search-input": "OK",
+        "data-cnstrc-search-submit-btn": "OK",
+        "data-cnstrc-item-id (carrusel)": "OK",
+        "data-cnstrc-item-price (carrusel)": "OK",
+        "data-cnstrc-btn (carrusel)": "OK",
+        "data-cnstrc-autosuggest": "N/V",
+        "data-cnstrc-item-section": "N/V",
+        "data-cnstrc-item-id (autocomplete)": "N/V",
+        "data-cnstrc-search": "OK",
+        "data-cnstrc-num-results": "OK",
+        "data-cnstrc-item-id (PLP)": "OK",
+        "data-cnstrc-item-price (PLP)": "OK",
+        "data-cnstrc-btn (PLP)": "OK",
+        "data-cnstrc-browse": "OK",
+        "data-cnstrc-filter-name": "OK",
+        "data-cnstrc-filter-value": "OK",
+        "data-cnstrc-num-results (Browse)": "OK",
+        "data-cnstrc-item-id (Browse)": "OK",
+        "data-cnstrc-product-detail": "OK",
+        "data-cnstrc-item-id (PDP)": "OK",
+        "data-cnstrc-item-price (PDP)": "OK",
+        "data-cnstrc-btn=\"add_to_cart\" (PDP)": "OK"
+      },
+      "collections": {
+        "measured": [
+          {
+            "url": "https://www.santaisabel.cl/busca?fq=H%3A11554",
+            "tags": {
+              "data-cnstrc-browse": "OK",
+              "data-cnstrc-filter-name": "OK",
+              "data-cnstrc-filter-value": "OK",
+              "data-cnstrc-num-results": "OK",
+              "data-cnstrc-item-id": "OK"
+            },
+            "pct": 100
+          },
+          {
+            "url": "https://www.santaisabel.cl/busca?fq=H%3A11787&nombre_promo=home-banner-carne-molida-s49-01122026",
+            "tags": {
+              "data-cnstrc-browse": "OK",
+              "data-cnstrc-filter-name": "OK",
+              "data-cnstrc-filter-value": "OK",
+              "data-cnstrc-num-results": "OK",
+              "data-cnstrc-item-id": "OK"
+            },
+            "pct": 100
+          },
+          {
+            "url": "https://www.santaisabel.cl/busca?fq=H%3A12071&nombre_promo=home-banner-pechuga-s49-03122026",
+            "tags": {
+              "data-cnstrc-browse": "OK",
+              "data-cnstrc-filter-name": "OK",
+              "data-cnstrc-filter-value": "OK",
+              "data-cnstrc-num-results": "OK",
+              "data-cnstrc-item-id": "OK"
+            },
+            "pct": 100
+          },
+          {
+            "url": "https://www.santaisabel.cl/busca?fq=H%3A12344&nombre_promo=home-banner-helados-s49-03122026",
+            "tags": {
+              "data-cnstrc-browse": "OK",
+              "data-cnstrc-filter-name": "OK",
+              "data-cnstrc-filter-value": "OK",
+              "data-cnstrc-num-results": "OK",
+              "data-cnstrc-item-id": "OK"
+            },
+            "pct": 100
+          },
+          {
+            "url": "https://www.santaisabel.cl/busca?fq=H%3A11725&nombre_promo=home-huincha-pollo-asado-deli-s49-05122026",
             "tags": {
               "data-cnstrc-browse": "OK",
               "data-cnstrc-filter-name": "OK",
